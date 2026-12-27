@@ -154,3 +154,15 @@ method, laboratory and unit. Values in ppm are divided by 10,000.
 
 The two tables are generated locally. This script is separate from the
 14-table checksum set above. It ships no measured sample records.
+
+## First-split compatibility
+
+After the public replay, run `python research/compatibility.py results`.
+The distance between the reported parent-grade interval and the interval
+of possible means of its finer pieces is zero for compatible records.
+A conservative numerical tolerance of 1e-8 grade units accommodates CSV
+rounding. Both primary multi-window tasks and all 78 shifted tasks had
+positive gaps. The latter involve 50 distinct parent-element pairs. The
+optional check writes two additional local CSV files outside the reference
+checksum set. Its 10% screen refers to the research cutoff, not an assay
+precision specification.
