@@ -1,0 +1,16 @@
+{
+  "attachment_audit.csv": "3c2b2214e1d4ee2bb8a9244448b920c4bed7f137015b8c30a13dd627d919f776",
+  "by_report.csv": "c53c743a2e3092b8114bd9dc04dfacb5662d1e68f450ca40701b73c245e61923",
+  "chain_summary.csv": "9a9dd80aa936da3150b0784c9c18720a79fa5a040cac8c6686a70b59bdb529a2",
+  "chain_tasks.csv": "cefd08b4b6f1adb1328defbaa90749081772011bfb8d13bf5283605fc7e1439d",
+  "confirmation_cost.csv": "e033ca58288ff5c147bbd0db580c6df370bcb2ca3bf4db169e07d55b3675bbd2",
+  "confirmation_tasks.csv": "876ddf3e74059533007dda0fa9864b39510b983838b4efe66e6221f4f2d63a4a",
+  "deflation.csv": "0ba3ea12a12cdc0843054fac121db672e96a4404ba496409d8889dc52a36245e",
+  "drop_report.csv": "801886793425f2d4e11f666d8673807ba3c82ed059f8b7bf2619219d638c7dc2",
+  "pair_index.csv": "a518f0c3bb376652e7fd2e764d80f806ef7fcc72f7fca9332ec71064ca91b0df",
+  "paired_by_threshold.csv": "551cc10eafd2297d969d731e9eb9077398cfa3b2c438d8ca5d3aadd318151fbd",
+  "screen.csv": "2a6abae1b26aade39f3840fafcecea1cc5f498922fe14aa4e1deb672dcea5729",
+  "shift_summary.csv": "f880b21d5e23fdb1dde7765937d0ccce6fa1a7c3002150e0a9e6ae8b56194a43",
+  "shift_tasks.csv": "30e045a20c7af31dc34496f3aa91652e93d32bb808878745bc31d25e611aa492",
+  "worked_examples.csv": "7f63928564c930b55490502ee6686b1d98d2b514625b103a42d8cbf00cf06092"
+}

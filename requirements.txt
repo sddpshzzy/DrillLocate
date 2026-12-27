@@ -1,0 +1,4 @@
+# Versions used for the optional LP, benchmark and historical study on Python 3.13.
+numpy==2.2.6
+pandas==2.3.0
+scipy==1.15.2
